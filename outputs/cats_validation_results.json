@@ -1,0 +1,10 @@
+{
+  "image": "sample_images/cats.png",
+  "target_class_id": 281,
+  "class_label": "tabby, tabby cat",
+  "original_confidence": 0.2771422266960144,
+  "deletion_auc": 0.05738743076242372,
+  "insertion_auc": 0.5968356702527673,
+  "randomized_model_correlation": 0.05830035168625188,
+  "sanity_check_passed": true
+}
